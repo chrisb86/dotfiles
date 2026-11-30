@@ -110,6 +110,8 @@ cask "mist"
 cask "moneymoney", args: { language: "de,deu,en,eng" }
 # Tool to control external monitor brightness & volume
 cask "monitorcontrol", args: { language: "de,deu,en,eng" }
+# Free and open-sourcve RSS reader
+cask "netnewswire"
 # Desktop sync client for Nextcloud software products
 cask "nextcloud"
 # Calculator and converter application
@@ -153,7 +155,6 @@ mas "Microsoft OneNote", id: 784801555
 mas "Microsoft PowerPoint", id: 462062816
 mas "Microsoft Word", id: 462054704
 mas "Parcel", id: 375589283
-mas "Reeder", id: 1529448980
 mas "TestFlight", id: 899247664
 mas "The Unarchiver", id: 425424353
 mas "Todoist", id: 585829637
